@@ -1,0 +1,26 @@
+.MainContainer{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  
+}
+.MainContainerForCards{
+  width: 90%;
+  margin-top: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    row-gap: 50px;
+    column-gap: 20px;
+}
+.card{
+    flex: 1 1 300px;
+    max-width: 400px;
+}
+.nav{
+    height: 80px;
+    background-color: rgb(187, 187, 187);
+}
